@@ -4,3 +4,4 @@ packages:
   - 'docs'
   - 'examples/*'
   - 'e2e'
+trustLockfile: true
